@@ -1,0 +1,560 @@
+Student ID,Name,Language,Score,Level,Mistake Topics,Learning Path
+S001,Quinn Martin,Java,85,Pro,"Multithreading, Collections - List","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Collections - List, Multithreading"
+S002,Alex Anderson,Python,64,Medium,"Generators - yield, Data Types - Lists, Lambda Functions, *args, Libraries - Pandas","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Data Types - Lists, *args, Generators - yield, Libraries - Pandas, Lambda Functions"
+S003,Reese Davis,Python,39,Weak,"String Slicing, Operator Precedence, Variables, Generators - yield, Modules - re, Built-in Functions, Data Types - Tuples, Data Types - Lists, *args, Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Operator Precedence, Functions, Data Types - Lists, Built-in Functions, Variables, String Slicing, Data Types - Tuples, *args, Modules - re, Generators - yield"
+S004,Cameron Williams,Java,0,Weak,"Exception Handling, Inheritance, Interfaces, Default Values, Multithreading, Synchronized Keyword, Math Class, Arithmetic Operators, Collections - List, Garbage Collection, Final Keyword, JVM, Classes, Main Method, String Class","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Classes, Default Values, Main Method, Arithmetic Operators, Inheritance, Interfaces, Final Keyword, Exception Handling, Collections - List, Math Class, Multithreading, JVM, Garbage Collection, Synchronized Keyword, String Class"
+S005,Peyton Rodriguez,Python,5,Weak,"__init__.py, String Slicing, Booleans, Operator Precedence, Variables, Decorators, Generators - yield, Modules - re, Data Types - Tuples, Data Types - Lists, Lambda Functions, *args, Libraries - Pandas, Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Operator Precedence, Functions, Data Types - Lists, Variables, String Slicing, Data Types - Tuples, Booleans, *args, Modules - re, Decorators, Generators - yield, Libraries - Pandas, Lambda Functions, __init__.py"
+S006,Reese Thomas,C++,92,Pro,STL,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: STL"
+S007,Rowan Smith,C++,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S008,Casey Davis,C++,10,Weak,"Function Overloading, Sizeof Operator, Loops, Operators - Modulo, Operators - Dereference, Templates, STL, Pointers, Memory Management, Arrays, Access Specifiers, Polymorphism, Virtual Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Operators - Modulo, Access Specifiers, Loops, Pointers, Memory Management, Function Overloading, Operators - Dereference, Sizeof Operator, STL, Templates, Polymorphism, Virtual Functions, Arrays"
+S009,Riley Anderson,Python,60,Medium,"__init__.py, String Slicing, Operator Precedence, Variables, Data Types - Tuples, Lambda Functions","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Operator Precedence, Variables, String Slicing, Data Types - Tuples, Lambda Functions, __init__.py"
+S010,Jamie Taylor,C++,46,Weak,"Function Overloading, Header Files, Loops, Templates, STL, Arrays, Access Specifiers, Polymorphism","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Header Files, Access Specifiers, Loops, Function Overloading, STL, Templates, Polymorphism, Arrays"
+S011,Jamie Smith,Java,93,Pro,Interfaces,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Interfaces"
+S012,Jordan Thompson,Python,68,Medium,"String Slicing, Operator Precedence, Modules - re, Data Types - Lists, Libraries - Pandas","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Operator Precedence, Data Types - Lists, String Slicing, Modules - re, Libraries - Pandas"
+S013,Cameron Taylor,Java,71,Medium,"Inheritance, Interfaces, Math Class, Arithmetic Operators, Classes","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Classes, Arithmetic Operators, Inheritance, Interfaces, Math Class"
+S014,Alex Jones,Python,88,Pro,"Operator Precedence, Booleans","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Operator Precedence, Booleans"
+S015,Jamie Anderson,C++,82,Pro,"Header Files, Virtual Functions, Operators - Modulo","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Header Files, Operators - Modulo, Virtual Functions"
+S016,Quinn Moore,Python,65,Medium,"Operator Precedence, Variables, Built-in Functions, Data Types - Tuples, Data Types - Lists, Lambda Functions","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Operator Precedence, Data Types - Lists, Built-in Functions, Variables, Data Types - Tuples, Lambda Functions"
+S017,Jamie Wilson,Python,32,Weak,"__init__.py, Booleans, String Slicing, Variables, Generators - yield, Modules - re, Built-in Functions, Lambda Functions, Libraries - Pandas, Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Functions, Built-in Functions, Variables, String Slicing, Booleans, Modules - re, Generators - yield, Libraries - Pandas, Lambda Functions, __init__.py"
+S018,Peyton Garcia,Java,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S019,Alex Martinez,Java,0,Weak,"Exception Handling, Inheritance, Interfaces, Default Values, Multithreading, Synchronized Keyword, Math Class, Arithmetic Operators, Collections - List, Garbage Collection, Final Keyword, JVM, Classes, Main Method, String Class","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Classes, Default Values, Main Method, Arithmetic Operators, Inheritance, Interfaces, Final Keyword, Exception Handling, Collections - List, Math Class, Multithreading, JVM, Garbage Collection, Synchronized Keyword, String Class"
+S020,Quinn Jackson,C++,49,Weak,"Header Files, Sizeof Operator, Loops, Templates, Access Specifiers, Arrays, Classes, Polymorphism","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Header Files, Classes, Access Specifiers, Loops, Sizeof Operator, Templates, Polymorphism, Arrays"
+S021,Sydney Garcia,Java,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S022,Reese Williams,Python,12,Weak,"__init__.py, Booleans, Operator Precedence, Decorators, Generators - yield, Modules - re, Data Types - Tuples, Built-in Functions, Data Types - Lists, Lambda Functions, *args, Libraries - Pandas, Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Operator Precedence, Functions, Data Types - Lists, Built-in Functions, Data Types - Tuples, Booleans, *args, Modules - re, Decorators, Generators - yield, Libraries - Pandas, Lambda Functions, __init__.py"
+S023,Rowan Martin,Python,44,Weak,"__init__.py, String Slicing, Variables, Modules - re, Built-in Functions, Data Types - Tuples, Data Types - Lists, *args, Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Functions, Data Types - Lists, Built-in Functions, Variables, String Slicing, Data Types - Tuples, *args, Modules - re, __init__.py"
+S024,Jamie Hernandez,C++,37,Weak,"Function Overloading, Sizeof Operator, Templates, STL, Access Specifiers, Memory Management, Arrays, Classes, Virtual Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Classes, Access Specifiers, Memory Management, Function Overloading, Sizeof Operator, STL, Templates, Virtual Functions, Arrays"
+S025,Quinn Smith,C++,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S026,Dakota Rodriguez,C++,88,Pro,"Sizeof Operator, Operators - Modulo","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Operators - Modulo, Sizeof Operator"
+S027,Dakota Martinez,Python,92,Pro,Decorators,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Decorators"
+S028,Peyton Thompson,Python,90,Pro,"Data Types - Lists, Variables","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Data Types - Lists, Variables"
+S029,Sydney Hernandez,C++,64,Medium,"Function Overloading, Sizeof Operator, Operators - Dereference, Memory Management, Virtual Functions","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Memory Management, Function Overloading, Operators - Dereference, Sizeof Operator, Virtual Functions"
+S030,Harper Jones,C++,82,Pro,"Templates, Header Files, Loops","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Header Files, Loops, Templates"
+S031,Riley Thompson,Java,34,Weak,"Exception Handling, Inheritance, Interfaces, Multithreading, Synchronized Keyword, Arithmetic Operators, Garbage Collection, Classes, Main Method, String Class","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Classes, Main Method, Arithmetic Operators, Inheritance, Interfaces, Exception Handling, Multithreading, Garbage Collection, Synchronized Keyword, String Class"
+S032,Cameron Anderson,Python,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S033,Harper Thompson,C++,74,Medium,"Header Files, Polymorphism, Loops, Virtual Functions","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Header Files, Loops, Polymorphism, Virtual Functions"
+S034,Morgan Jones,C++,15,Weak,"Header Files, Sizeof Operator, Loops, Operators - Modulo, Operators - Dereference, Templates, STL, Access Specifiers, Pointers, Memory Management, Classes, Polymorphism, Virtual Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Header Files, Operators - Modulo, Classes, Access Specifiers, Loops, Pointers, Memory Management, Operators - Dereference, Sizeof Operator, STL, Templates, Polymorphism, Virtual Functions"
+S035,Rowan Taylor,Python,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S036,Riley Anderson,Java,78,Pro,"Garbage Collection, Final Keyword, Collections - List","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Final Keyword, Collections - List, Garbage Collection"
+S037,Cameron Wilson,Python,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S038,Avery Brown,Python,60,Medium,"__init__.py, String Slicing, Operator Precedence, Variables, Lambda Functions, *args","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Operator Precedence, Variables, String Slicing, *args, Lambda Functions, __init__.py"
+S039,Riley Martin,Python,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S040,Reese Thomas,Python,7,Weak,"__init__.py, String Slicing, Operator Precedence, Variables, Decorators, Generators - yield, Modules - re, Built-in Functions, Data Types - Tuples, Data Types - Lists, Lambda Functions, *args, Libraries - Pandas, Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Operator Precedence, Functions, Data Types - Lists, Built-in Functions, Variables, String Slicing, Data Types - Tuples, *args, Modules - re, Decorators, Generators - yield, Libraries - Pandas, Lambda Functions, __init__.py"
+S041,Peyton Thompson,Python,85,Pro,"Lambda Functions, Modules - re","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Modules - re, Lambda Functions"
+S042,Jamie Jones,Java,75,Medium,"Classes, Main Method, Final Keyword, JVM","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Classes, Main Method, Final Keyword, JVM"
+S043,Dakota Thomas,C++,79,Pro,"Templates, Access Specifiers, Virtual Functions","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Access Specifiers, Templates, Virtual Functions"
+S044,Dakota Garcia,Java,22,Weak,"Exception Handling, Interfaces, Default Values, Multithreading, Synchronized Keyword, Math Class, Garbage Collection, Final Keyword, JVM, Main Method, String Class","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Default Values, Main Method, Interfaces, Final Keyword, Exception Handling, Math Class, Multithreading, JVM, Garbage Collection, Synchronized Keyword, String Class"
+S045,Sydney Johnson,Java,59,Medium,"Multithreading, Synchronized Keyword, Math Class, Arithmetic Operators, JVM, Classes","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Classes, Arithmetic Operators, Math Class, Multithreading, JVM, Synchronized Keyword"
+S046,Peyton Jackson,Java,80,Pro,"Synchronized Keyword, Inheritance, Interfaces","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Inheritance, Interfaces, Synchronized Keyword"
+S047,Blake Thomas,C++,93,Pro,Function Overloading,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Function Overloading"
+S048,Riley Moore,Java,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S049,Sydney Smith,Python,87,Pro,"__init__.py, Built-in Functions","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Built-in Functions, __init__.py"
+S050,Taylor Thompson,Python,72,Medium,"Data Types - Lists, Generators - yield, Decorators, Booleans","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Data Types - Lists, Booleans, Decorators, Generators - yield"
+S051,Morgan Smith,C++,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S052,Reese Taylor,C++,85,Pro,"Templates, Memory Management","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Memory Management, Templates"
+S053,Quinn Moore,C++,63,Medium,"Loops, Operators - Modulo, Operators - Dereference, Pointers, Arrays, Classes","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Operators - Modulo, Classes, Loops, Pointers, Operators - Dereference, Arrays"
+S054,Morgan Williams,Java,20,Weak,"Inheritance, Interfaces, Synchronized Keyword, Math Class, Arithmetic Operators, Collections - List, Garbage Collection, Final Keyword, JVM, Classes, Main Method, String Class","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Classes, Main Method, Arithmetic Operators, Inheritance, Interfaces, Final Keyword, Collections - List, Math Class, JVM, Garbage Collection, Synchronized Keyword, String Class"
+S055,Riley Brown,Python,22,Weak,"__init__.py, Booleans, String Slicing, Operator Precedence, Variables, Decorators, Generators - yield, Data Types - Tuples, Lambda Functions, *args, Libraries - Pandas","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Operator Precedence, Variables, String Slicing, Data Types - Tuples, Booleans, *args, Decorators, Generators - yield, Libraries - Pandas, Lambda Functions, __init__.py"
+S056,Jordan Taylor,Java,67,Medium,"Inheritance, Synchronized Keyword, Arithmetic Operators, Garbage Collection, Final Keyword","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Arithmetic Operators, Inheritance, Final Keyword, Garbage Collection, Synchronized Keyword"
+S057,Taylor Thomas,C++,5,Weak,"Function Overloading, Header Files, Sizeof Operator, Loops, Operators - Modulo, Operators - Dereference, Templates, STL, Pointers, Memory Management, Arrays, Access Specifiers, Polymorphism, Virtual Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Header Files, Operators - Modulo, Access Specifiers, Loops, Pointers, Memory Management, Function Overloading, Operators - Dereference, Sizeof Operator, STL, Templates, Polymorphism, Virtual Functions, Arrays"
+S058,Jordan White,C++,67,Medium,"Function Overloading, Header Files, Operators - Modulo, Arrays, Virtual Functions","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Header Files, Operators - Modulo, Function Overloading, Virtual Functions, Arrays"
+S059,Blake Williams,Python,21,Weak,"__init__.py, String Slicing, Operator Precedence, Variables, Decorators, Generators - yield, Built-in Functions, Data Types - Tuples, Data Types - Lists, Lambda Functions, Libraries - Pandas, Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Operator Precedence, Functions, Data Types - Lists, Built-in Functions, Variables, String Slicing, Data Types - Tuples, Decorators, Generators - yield, Libraries - Pandas, Lambda Functions, __init__.py"
+S060,Quinn Anderson,Java,95,Pro,Main Method,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Main Method"
+S061,Cameron Anderson,C++,28,Weak,"Header Files, Sizeof Operator, Loops, Operators - Modulo, Operators - Dereference, STL, Pointers, Memory Management, Access Specifiers, Polymorphism, Virtual Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Header Files, Operators - Modulo, Access Specifiers, Loops, Pointers, Memory Management, Operators - Dereference, Sizeof Operator, STL, Polymorphism, Virtual Functions"
+S062,Jesse Martin,C++,17,Weak,"Function Overloading, Sizeof Operator, Loops, Operators - Modulo, Templates, STL, Pointers, Memory Management, Arrays, Access Specifiers, Polymorphism, Virtual Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Operators - Modulo, Access Specifiers, Loops, Pointers, Memory Management, Function Overloading, Sizeof Operator, STL, Templates, Polymorphism, Virtual Functions, Arrays"
+S063,Reese Thomas,C++,60,Medium,"Function Overloading, Access Specifiers, Memory Management, Classes, Polymorphism, Virtual Functions","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Classes, Access Specifiers, Memory Management, Function Overloading, Polymorphism, Virtual Functions"
+S064,Blake Williams,Python,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S065,Reese Smith,C++,85,Pro,"Function Overloading, Virtual Functions","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Function Overloading, Virtual Functions"
+S066,Harper Hernandez,Java,8,Weak,"Exception Handling, Inheritance, Interfaces, Default Values, Multithreading, Math Class, Arithmetic Operators, Collections - List, Garbage Collection, Final Keyword, JVM, Classes, Main Method, String Class","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Classes, Default Values, Main Method, Arithmetic Operators, Inheritance, Interfaces, Final Keyword, Exception Handling, Collections - List, Math Class, Multithreading, JVM, Garbage Collection, String Class"
+S067,Casey Taylor,Python,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S068,Harper Jones,Python,95,Pro,Data Types - Lists,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Data Types - Lists"
+S069,Alex Taylor,Java,75,Medium,"Classes, Math Class, Arithmetic Operators, Garbage Collection","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Classes, Arithmetic Operators, Math Class, Garbage Collection"
+S070,Blake Brown,C++,81,Pro,"Sizeof Operator, Access Specifiers, Operators - Dereference","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Access Specifiers, Operators - Dereference, Sizeof Operator"
+S071,Harper Smith,Python,36,Weak,"Booleans, String Slicing, Decorators, Generators - yield, Modules - re, Data Types - Tuples, Data Types - Lists, Lambda Functions, *args","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Data Types - Lists, String Slicing, Data Types - Tuples, Booleans, *args, Modules - re, Decorators, Generators - yield, Lambda Functions"
+S072,Alex Rodriguez,Python,92,Pro,Libraries - Pandas,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Libraries - Pandas"
+S073,Avery Brown,Python,80,Pro,"Operator Precedence, Lambda Functions, Booleans","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Operator Precedence, Booleans, Lambda Functions"
+S074,Riley Thomas,Java,93,Pro,Final Keyword,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Final Keyword"
+S075,Reese Davis,Java,67,Medium,"Exception Handling, Inheritance, Synchronized Keyword, Classes, String Class","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Classes, Inheritance, Exception Handling, Synchronized Keyword, String Class"
+S076,Casey Garcia,Java,51,Weak,"Exception Handling, Inheritance, Interfaces, Synchronized Keyword, Arithmetic Operators, Collections - List, Classes, Main Method","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Classes, Main Method, Arithmetic Operators, Inheritance, Interfaces, Exception Handling, Collections - List, Synchronized Keyword"
+S077,Jesse Hernandez,Python,64,Medium,"String Slicing, Generators - yield, Lambda Functions, Libraries - Pandas, Functions","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Functions, String Slicing, Generators - yield, Libraries - Pandas, Lambda Functions"
+S078,Jesse Johnson,Java,93,Pro,Math Class,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Math Class"
+S079,Dakota Davis,Python,82,Pro,"Operator Precedence, Lambda Functions, Functions","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Operator Precedence, Functions, Lambda Functions"
+S080,Harper Johnson,Java,75,Medium,"Multithreading, Arithmetic Operators, Inheritance, Collections - List","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Arithmetic Operators, Inheritance, Collections - List, Multithreading"
+S081,Harper Moore,Python,65,Medium,"String Slicing, Variables, Generators - yield, Lambda Functions, *args","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Variables, String Slicing, *args, Generators - yield, Lambda Functions"
+S082,Taylor Rodriguez,C++,19,Weak,"Function Overloading, Sizeof Operator, Loops, Operators - Modulo, Operators - Dereference, Templates, STL, Access Specifiers, Arrays, Classes, Polymorphism, Virtual Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Operators - Modulo, Classes, Access Specifiers, Loops, Function Overloading, Operators - Dereference, Sizeof Operator, STL, Templates, Polymorphism, Virtual Functions, Arrays"
+S083,Jamie Martinez,Python,15,Weak,"__init__.py, String Slicing, Operator Precedence, Variables, Decorators, Modules - re, Built-in Functions, Data Types - Tuples, Data Types - Lists, Lambda Functions, *args, Libraries - Pandas, Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Operator Precedence, Functions, Data Types - Lists, Built-in Functions, Variables, String Slicing, Data Types - Tuples, *args, Modules - re, Decorators, Libraries - Pandas, Lambda Functions, __init__.py"
+S084,Cameron Jackson,Python,59,Medium,"__init__.py, Modules - re, Data Types - Lists, Lambda Functions, Libraries - Pandas, Functions","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Functions, Data Types - Lists, Modules - re, Libraries - Pandas, Lambda Functions, __init__.py"
+S085,Avery Wilson,Python,83,Pro,"Operator Precedence, Modules - re, Built-in Functions","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Operator Precedence, Built-in Functions, Modules - re"
+S086,Dakota Rodriguez,Python,39,Weak,"Operator Precedence, Variables, Decorators, Generators - yield, Data Types - Tuples, Data Types - Lists, Lambda Functions, *args, Libraries - Pandas","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Operator Precedence, Data Types - Lists, Variables, Data Types - Tuples, *args, Decorators, Generators - yield, Libraries - Pandas, Lambda Functions"
+S087,Blake Thompson,Python,100,Pro,,"Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: "
+S088,Harper Martinez,C++,71,Medium,"Function Overloading, Templates, Pointers, Operators - Dereference","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Pointers, Function Overloading, Operators - Dereference, Templates"
+S089,Riley Martin,Java,75,Medium,"Classes, Math Class, Main Method, JVM","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Classes, Main Method, Math Class, JVM"
+S090,Jamie Johnson,Python,71,Medium,"String Slicing, Operator Precedence, Modules - re, Built-in Functions, Functions","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Operator Precedence, Functions, Built-in Functions, String Slicing, Modules - re"
+S091,Taylor Thompson,C++,83,Pro,"Function Overloading, Classes, Access Specifiers","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Classes, Access Specifiers, Function Overloading"
+S092,Reese Anderson,C++,49,Weak,"Header Files, Loops, Operators - Modulo, Templates, Memory Management, Arrays, Classes, Virtual Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Header Files, Operators - Modulo, Classes, Loops, Memory Management, Templates, Virtual Functions, Arrays"
+S093,Blake Thomas,C++,57,Medium,"Header Files, Operators - Dereference, Templates, Pointers, Arrays, Virtual Functions","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Header Files, Pointers, Operators - Dereference, Templates, Virtual Functions, Arrays"
+S094,Alex Martin,C++,46,Weak,"Header Files, Loops, Templates, STL, Pointers, Classes, Polymorphism, Virtual Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Header Files, Classes, Loops, Pointers, STL, Templates, Polymorphism, Virtual Functions"
+S095,Avery Garcia,C++,32,Weak,"Header Files, Sizeof Operator, Operators - Dereference, Templates, STL, Access Specifiers, Pointers, Classes, Polymorphism, Virtual Functions","Focus on Basics:
+- Variables
+- Data Types
+- Control Structures
+- Functions
+- Improve on: Header Files, Classes, Access Specifiers, Pointers, Operators - Dereference, Sizeof Operator, STL, Templates, Polymorphism, Virtual Functions"
+S096,Jesse Brown,Java,59,Medium,"Inheritance, Multithreading, Math Class, JVM, Classes, String Class","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Classes, Inheritance, Math Class, Multithreading, JVM, String Class"
+S097,Sydney Johnson,Java,63,Medium,"Exception Handling, Inheritance, Multithreading, Default Values, Collections - List, Classes","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Classes, Default Values, Inheritance, Exception Handling, Collections - List, Multithreading"
+S098,Dakota Taylor,Java,77,Pro,"String Class, JVM, Collections - List","Advanced Topics:
+- Decorators / Multithreading
+- Memory Management
+- STL / JVM
+- Improve on: Collections - List, JVM, String Class"
+S099,Morgan Davis,Python,65,Medium,"__init__.py, String Slicing, Generators - yield, Data Types - Lists, *args","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Data Types - Lists, String Slicing, *args, Generators - yield, __init__.py"
+S100,Casey Moore,Java,65,Medium,"Default Values, Synchronized Keyword, Math Class, Collections - List, JVM","Intermediate Topics:
+- OOP Concepts
+- Collections
+- File Handling
+- Modules
+- Improve on: Default Values, Collections - List, Math Class, JVM, Synchronized Keyword"
